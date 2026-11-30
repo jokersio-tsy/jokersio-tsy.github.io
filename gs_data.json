@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 142,
+  "citedby": 144,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -141,6 +141,21 @@
         "2338901982686123231"
       ]
     },
+    "2UwjVasAAAAJ:MXK_kJrjxJIC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:MXK_kJrjxJIC",
+      "num_citations": 5,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16393430550109484676",
+      "cites_id": [
+        "16393430550109484676"
+      ]
+    },
     "2UwjVasAAAAJ:WF5omc3nYNoC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -187,21 +202,6 @@
         "18134269311725438016"
       ]
     },
-    "2UwjVasAAAAJ:MXK_kJrjxJIC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "2UwjVasAAAAJ:MXK_kJrjxJIC",
-      "num_citations": 4,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16393430550109484676",
-      "cites_id": [
-        "16393430550109484676"
-      ]
-    },
     "2UwjVasAAAAJ:UebtZRa9Y70C": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -226,7 +226,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:5nxA0vEk-isC",
-      "num_citations": 2,
+      "num_citations": 3,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16882596181438724365",
       "cites_id": [
         "16882596181438724365"
@@ -253,7 +253,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 142,
+  "citedby5y": 144,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -261,9 +261,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 106
+    "2026": 108
   },
-  "updated": "2026-11-29T03:00:11.722947+00:00",
+  "updated": "2026-11-30T03:00:18.023259+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
@@ -369,6 +369,11 @@
       "week": "2026-11-23",
       "citedby": 134,
       "updated": "2026-11-23T03:00:17.338423+00:00"
+    },
+    {
+      "week": "2026-11-30",
+      "citedby": 144,
+      "updated": "2026-11-30T03:00:18.023259+00:00"
     }
   ]
 }
