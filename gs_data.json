@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 144,
+  "citedby": 145,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -126,6 +126,22 @@
         "3187083707527837893"
       ]
     },
+    "2UwjVasAAAAJ:Se3iqnhoufwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "MapTab: Are MLLMs Ready for Multi-Criteria Route Planning in Heterogeneous Graphs?",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:Se3iqnhoufwC",
+      "num_citations": 6,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9418012546504353805,18134269311725438016",
+      "cites_id": [
+        "9418012546504353805",
+        "18134269311725438016"
+      ]
+    },
     "2UwjVasAAAAJ:2osOgNQ5qMEC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -186,22 +202,6 @@
         "12219654304934897974"
       ]
     },
-    "2UwjVasAAAAJ:Se3iqnhoufwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "MapTab: Are MLLMs Ready for Multi-Criteria Route Planning in Heterogeneous Graphs?",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "2UwjVasAAAAJ:Se3iqnhoufwC",
-      "num_citations": 5,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9418012546504353805,18134269311725438016",
-      "cites_id": [
-        "9418012546504353805",
-        "18134269311725438016"
-      ]
-    },
     "2UwjVasAAAAJ:UebtZRa9Y70C": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -253,7 +253,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 144,
+  "citedby5y": 145,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -261,9 +261,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 108
+    "2026": 109
   },
-  "updated": "2026-11-30T03:00:18.023259+00:00",
+  "updated": "2026-12-01T03:00:19.486654+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
