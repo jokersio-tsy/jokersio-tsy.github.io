@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 145,
+  "citedby": 146,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -28,7 +28,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:u5HHmVD_uO8C",
-      "num_citations": 42,
+      "num_citations": 43,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3647096781729090049",
       "cites_id": [
         "3647096781729090049"
@@ -232,6 +232,17 @@
         "16882596181438724365"
       ]
     },
+    "2UwjVasAAAAJ:3fE2CSJIrl8C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:3fE2CSJIrl8C",
+      "num_citations": 0
+    },
     "2UwjVasAAAAJ:8k81kl-MbHgC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -253,7 +264,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 145,
+  "citedby5y": 146,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -261,9 +272,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 109
+    "2026": 110
   },
-  "updated": "2026-12-03T03:00:14.343839+00:00",
+  "updated": "2026-12-04T03:00:19.568752+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
