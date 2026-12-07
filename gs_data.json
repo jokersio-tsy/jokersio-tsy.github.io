@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 146,
+  "citedby": 147,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -90,7 +90,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:hqOjcs7Dif8C",
-      "num_citations": 8,
+      "num_citations": 9,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10848311606657277781",
       "cites_id": [
         "10848311606657277781"
@@ -264,7 +264,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 146,
+  "citedby5y": 147,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -272,9 +272,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 110
+    "2026": 111
   },
-  "updated": "2026-12-06T03:00:20.684449+00:00",
+  "updated": "2026-12-07T03:00:17.188072+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
@@ -385,6 +385,11 @@
       "week": "2026-11-30",
       "citedby": 144,
       "updated": "2026-11-30T03:00:18.023259+00:00"
+    },
+    {
+      "week": "2026-12-07",
+      "citedby": 147,
+      "updated": "2026-12-07T03:00:17.188072+00:00"
     }
   ]
 }
