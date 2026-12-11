@@ -13,6 +13,48 @@ window.SITE_CONFIG = {
 
 window.SITE_PUBLICATIONS = [
   {
+    slug: "joyai-retail-vl",
+    category: "technical-report",
+    selected: true,
+    selectedOrder: 0,
+    title: "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    authors: "Sule Bai, Ximan Liu, <u>Shi-Yu Tian</u>, Guoqing Yang, Yong Liu, Tianrui Zhu, Yeda Wang, Chengzhi Gao, Weishan Bi, Yipeng Sun, Simiu Gu, Zheng Li, et al.",
+    venueShort: "",
+    venueFull: "JoyAI-Retail Multimodal and AIGC Group. Technical report, December 2026.",
+    summary: "JoyAI-Retail-VL is JD Retail’s multimodal foundation for e-commerce. Trained on large-scale, real-world retail data, it supports shopping, merchant operations, and platform governance. Its shared inference platform serves hundreds of teams and has handled billions of requests.",
+    summaryZh: "JoyAI-Retail-VL 是京东零售的多模态基座，基于海量真实零售数据训练而成，覆盖消费者购物、商家经营和平台治理等场景。目前，统一推理平台已服务数百个团队，累计处理数十亿次请求。",
+    badges: [
+      { label: "Technical Report" }
+    ],
+    thumb: {
+      type: "image",
+      src: "./projects/joyai-retail-vl/image/benchmark.png",
+      badge: "Tech Report",
+      logo: { src: "./projects/joyai-retail-vl/image/jingdong-logo.png", alt: "JD.com", altZh: "京东" },
+      alt: "Figure 1 compares JoyAI-Retail-VL-27B with seven other models on ten retail tasks in thinking and non-thinking modes.",
+      altZh: "图 1 对比 JoyAI-Retail-VL-27B 与七款模型在十类电商任务上开启和关闭思考模式时的表现。",
+      contain: true
+    },
+    selectedLinks: [
+      { label: "ArXiv", href: "https://arxiv.org/abs/2612.16321", primary: true }
+    ],
+    fullLinks: [
+      { label: "ArXiv", href: "https://arxiv.org/abs/2612.16321" }
+    ]
+  },
+  {
+    slug: "unite",
+    category: "conference",
+    selected: false,
+    title: "UNITE: Unified Test-Time Adaptation Benchmark across Tasks, Architectures, Protocols and Metrics",
+    authors: "Zhi Zhou, Kun-Yang Yu, <u>Shi-Yu Tian</u>, Ming Yang, Yu-Feng Li.",
+    venueFull: "In: AAAI Conference on Artificial Intelligence (AAAI 2027).",
+    ratings: [
+      { label: "CCF-A", type: "ccf" }
+    ],
+    fullLinks: []
+  },
+  {
     slug: "last",
     category: "conference",
     selected: true,
@@ -53,7 +95,7 @@ window.SITE_PUBLICATIONS = [
     selectedOrder: 1,
     venueTag: "Preprint",
     title: "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
-    authors: "<u>Shi-Yu Tian</u>*, Yong Liu*, Ximan Liu, Tianrui Zhu, Sule Bai, Xinwei Yang, Ruiqi Liu, Kun-Yang Yu, Ming Yang, Zhi Zhou, Yu-Feng Li, Yipeng Sun, Gu Simiu.",
+    authors: "<u>Shi-Yu Tian</u>, Yong Liu, Ximan Liu, Tianrui Zhu, Sule Bai, Xinwei Yang, Ruiqi Liu, Kun-Yang Yu, Ming Yang, Zhi Zhou, Yu-Feng Li, Yipeng Sun, Gu Simiu.",
     venueShort: "Preprint.",
     venueFull: "Preprint.",
     summary: "RoadMOPD combines cross-teacher-guided token credit assignment with preventive gradient projection to mitigate cross-domain conflicts in multi-teacher on-policy distillation.",
@@ -156,7 +198,7 @@ window.SITE_PUBLICATIONS = [
     selectedOrder: 2,
     venueTag: "Preprint",
     title: "Self-Evolving Neuro-Symbolic Skills for Tool-Augmented Spatial Reasoning",
-    authors: "<u>Shi-Yu Tian</u>*, Zhuo-Xia Wang*, Xuan-Yi Zhu, Zhi Zhou, Xinwei Yang, Kun-Yang Yu, Ming Yang, Yang Chen, Yu-Feng Li.",
+    authors: "<u>Shi-Yu Tian</u>, Zhuo-Xia Wang, Xuan-Yi Zhu, Zhi Zhou, Xinwei Yang, Kun-Yang Yu, Ming Yang, Yang Chen, Yu-Feng Li.",
     venueShort: "Preprint.",
     venueFull: "Preprint.",
     summary: "A self-evolving neuro-symbolic framework that retrieves, executes, refines, fuses, and prunes reusable tool-use and geometry skills for spatial reasoning.",
@@ -187,7 +229,7 @@ window.SITE_PUBLICATIONS = [
     selectedOrder: 4,
     venueTag: "ACL 2026",
     title: "TabularMath: Understanding Math Reasoning over Tables with Large Language Models",
-    authors: "<u>Shi-Yu Tian</u>*, Zhi Zhou*, Wei Dong*, Kun-Yang Yu, Ming Yang, Zi-Jian Cheng, Lan-Zhe Guo, Yu-Feng Li.",
+    authors: "<u>Shi-Yu Tian</u>, Zhi Zhou, Wei Dong, Kun-Yang Yu, Ming Yang, Zi-Jian Cheng, Lan-Zhe Guo, Yu-Feng Li.",
     venueShort: "In: Findings of the Association for Computational Linguistics: ACL 2026.",
     venueFull: "In: Findings of the Association for Computational Linguistics (ACL 2026 Findings).",
     summary: "A neuro-symbolic pipeline and benchmark for studying mathematical reasoning over large, imperfect, and multimodal tables.",
@@ -227,7 +269,7 @@ window.SITE_PUBLICATIONS = [
     selectedOrder: 5,
     venueTag: "EMNLP 2025",
     title: "VCSearch: Bridging the Gap Between Well-Defined and Ill-Defined Problems in Mathematical Reasoning",
-    authors: "<u>Shi-Yu Tian</u>*, Zhi Zhou*, Kun-Yang Yu, Ming Yang, Lin-Han Jia, Lan-Zhe Guo, Yu-Feng Li.",
+    authors: "<u>Shi-Yu Tian</u>, Zhi Zhou, Kun-Yang Yu, Ming Yang, Lin-Han Jia, Lan-Zhe Guo, Yu-Feng Li.",
     venueShort: "In: Conference on Empirical Methods in Natural Language Processing.",
     venueFull: "In: Conference on Empirical Methods in Natural Language Processing (EMNLP 2025 Oral).",
     summary: "A training-free neuro-symbolic framework and benchmark for identifying unsolvable mathematical reasoning problems with missing or contradictory conditions.",

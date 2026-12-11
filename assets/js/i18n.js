@@ -30,6 +30,9 @@
     "experience.period": "2026.06 — 至今",
     "experience.jd": '京东零售 <a href="https://campus.jd.com/#/talentProject" target="_blank" rel="noreferrer">TGT（顶尖青年技术天才计划）</a> 实习生',
     "news.title": "🎉 最新动态",
+    "news.joyaiRetailVlIntro": "[2026/12] 我们发布了京东零售多模态基座",
+    "news.joyaiRetailVlEnding": "的技术报告。",
+    "news.uniteAaai": '[2026/12] <span class="news-icon" aria-hidden="true">✦</span><b>UNITE</b> 被 <b>AAAI 2027</b> 录用。',
     "news.lastKdd": '[2026/11] <span class="news-icon" aria-hidden="true">✦</span><a href="https://arxiv.org/abs/2604.09712" target="_blank" rel="noreferrer"><b>LAST</b></a> 被 <b>KDD 2027</b> 录用。',
     "news.roadmopdHf": '[2026/10] <a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> 登上 <a href="https://huggingface.co/papers/2610.13521" target="_blank" rel="noreferrer"><b>🤗 Hugging Face Daily Papers Top 3</b></a>，随后也获 <a href="https://www.jiqizhixin.com/articles/2026-11-02-8" target="_blank" rel="noreferrer"><b>机器之心</b></a> 报道！',
     "news.roadmopd": '[2026/10] 我们发布了 <a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> 预印本，通过跨教师守护缓解多教师同策略蒸馏中的梯度冲突。',
@@ -49,6 +52,7 @@
     "publications.view": "论文展示方式",
     "publications.selected": "代表论文",
     "publications.all": "全部论文（按时间）",
+    "publications.technicalReports": "技术报告",
     "publications.conference": "会议论文",
     "publications.journal": "期刊论文",
     "publications.preprint": "预印本与研讨会论文",
@@ -70,7 +74,8 @@
     "publicationsPage.description": "田时雨的完整论文列表。",
     "publicationsPage.eyebrow": "研究论文",
     "publicationsPage.title": "📝 完整论文列表",
-    "publicationsPage.intro": "按类别列出全部论文。* 表示共同第一作者。",
+    "publicationsPage.intro": "按类别列出全部论文。",
+    "publicationsPage.technicalReports": "📄 技术报告",
     "publicationsPage.conference": "🎤 会议论文",
     "publicationsPage.journal": "📚 期刊论文",
     "publicationsPage.preprint": "🧪 预印本与研讨会论文"
@@ -85,6 +90,7 @@
     "Benchmark": "评测基准",
     "Poster": "海报",
     "Preprint": "预印本",
+    "Technical Report": "技术报告",
     "Oral": "口头报告"
   };
   const original = new WeakMap();

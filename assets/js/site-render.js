@@ -55,6 +55,7 @@
         <div class="paper-thumb${containClass}">
           <img src="${escapeHtml(thumb.src)}" alt="${escapeHtml(localizedText(thumb.alt, thumb.altZh) || publication.title)}">
           ${thumb.badge ? `<span class="thumb-badge">${escapeHtml(label(thumb.badge))}</span>` : ""}
+          ${thumb.logo ? `<img class="thumb-logo" src="${escapeHtml(thumb.logo.src)}" alt="${escapeHtml(localizedText(thumb.logo.alt, thumb.logo.altZh))}">` : ""}
         </div>
       `;
     }
@@ -115,8 +116,9 @@
 
   function renderSelectedWork(publication, index) {
     const delay = 30 + index * 60;
+    const venue = publication.venueShort ?? publication.venueFull;
     return `
-      <article class="paper-card fade-up" style="--delay: ${delay}ms;">
+      <article class="paper-card fade-up" data-category="${escapeHtml(publication.category)}" style="--delay: ${delay}ms;">
         ${renderSelectedThumb(publication)}
         <div class="paper-content">
           <div class="paper-head">
@@ -125,7 +127,7 @@
           </div>
           <h3 lang="en" translate="no">${escapeHtml(publication.title)}</h3>
           <p class="paper-authors" lang="en" translate="no">${emphasizeAuthorName(publication.authors)}</p>
-          <p class="paper-venue" lang="en" translate="no">${escapeHtml(publication.venueShort || publication.venueFull || "")}</p>
+          ${venue ? `<p class="paper-venue" lang="en" translate="no">${escapeHtml(venue)}</p>` : ""}
           <p class="paper-summary">${escapeHtml(localizedText(publication.summary, publication.summaryZh) || "")}</p>
           <div class="paper-links">
             ${(publication.selectedLinks || []).map(renderSelectedLink).join("")}
@@ -195,6 +197,7 @@
 
   function renderHomeFullPublications() {
     const groups = [
+      { id: "home-technical-report-list", category: "technical-report" },
       { id: "home-conference-list", category: "conference" },
       { id: "home-journal-list", category: "journal" },
       { id: "home-preprint-list", category: "preprint" }
@@ -258,6 +261,7 @@
 
   function renderFullPublications() {
     const groups = [
+      { id: "technical-report-list", category: "technical-report" },
       { id: "conference-list", category: "conference" },
       { id: "journal-list", category: "journal" },
       { id: "preprint-list", category: "preprint" }

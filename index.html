@@ -1175,6 +1175,7 @@
     .jd-dog-icon {
       display: inline-flex;
       align-items: center;
+      vertical-align: middle;
       width: 28px;
       height: 20px;
       flex: 0 0 auto;
@@ -1252,6 +1253,22 @@
       margin-top: 0.45rem;
     }
 
+    .news-report {
+      text-wrap: balance;
+    }
+
+    .news-report a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2em;
+      vertical-align: baseline;
+    }
+
+    .news-report a,
+    .news-report-ending {
+      white-space: nowrap;
+    }
+
     .news-icon {
       display: none;
     }
@@ -1286,6 +1303,15 @@
     .paper-thumb.teaser-contain img {
       border-radius: 0;
       background: #ffffff;
+    }
+
+    .paper-thumb img.thumb-logo {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.45rem;
+      width: min(5.5rem, 35%);
+      height: auto;
+      background: transparent;
     }
 
     .thumb-badge {
@@ -1332,10 +1358,12 @@
     }
 
     .meta-pill.rank,
-    .meta-pill.highlight-rank {
+    .meta-pill.highlight-rank,
+    .paper-card[data-category="technical-report"] .meta-pill {
       background: rgba(216, 154, 43, 0.16);
       color: #8a5a09;
       border-color: rgba(216, 154, 43, 0.18);
+      border-radius: 999px;
     }
 
     .meta-pill.highlight-rank::before {
@@ -1786,6 +1814,8 @@
       </div>
       <div class="plain-panel news-panel fade-up" style="--delay: 30ms;">
         <ul class="news-list">
+          <li class="news-report"><span data-i18n="news.joyaiRetailVlIntro">[2026/12] We released JD Retail’s</span> <a href="https://arxiv.org/abs/2612.16321" target="_blank" rel="noreferrer"><b>JoyAI-Retail-VL</b><span class="jd-dog-icon" aria-hidden="true"><img src="./src/jd-dog.svg" alt=""></span></a> <span class="news-report-ending" data-i18n="news.joyaiRetailVlEnding">technical report.</span></li>
+          <li data-i18n="news.uniteAaai">[2026/12] <span class="news-icon" aria-hidden="true">&#10022;</span><b>UNITE</b> was accepted to <b>AAAI 2027</b>.</li>
           <li data-i18n="news.lastKdd">[2026/11] <span class="news-icon" aria-hidden="true">&#10022;</span><a href="https://arxiv.org/abs/2604.09712" target="_blank" rel="noreferrer"><b>LAST</b></a> is accepted by <b>KDD 2027</b>.</li>
           <li data-i18n="news.roadmopdHf">[2026/10] <a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> reached <a href="https://huggingface.co/papers/2610.13521" target="_blank" rel="noreferrer"><b>🤗 Hugging Face Daily Papers Top 3</b></a> and was later featured in <a href="https://www.jiqizhixin.com/articles/2026-11-02-8" target="_blank" rel="noreferrer"><b>机器之心</b></a>!</li>
           <li data-i18n="news.roadmopd">[2026/10] We released the <a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> preprint, introducing cross-teacher guarding to mitigate gradient conflicts in multi-teacher on-policy distillation.</li>
@@ -1818,6 +1848,10 @@
         <div class="paper-list" id="selected-works-list"></div>
       </div>
       <div class="pub-group publication-panel" id="all-publications-panel" role="tabpanel" hidden>
+        <div class="home-publication-group">
+          <h3 class="pub-group-title" data-i18n="publications.technicalReports">Technical Reports</h3>
+          <ol class="pub-list home-pub-list" id="home-technical-report-list"></ol>
+        </div>
         <div class="home-publication-group">
           <h3 class="pub-group-title" data-i18n="publications.conference">Conference Papers</h3>
           <ol class="pub-list home-pub-list" id="home-conference-list"></ol>
@@ -1873,8 +1907,8 @@
     </footer>
     </div>
   </main>
-  <script src="./assets/data/publications.js?v=20261119-roadmopd-code"></script>
-  <script src="./assets/js/i18n.js?v=20261114-news-v2"></script>
-  <script src="./assets/js/site-render.js?v=20261114-selected"></script>
+  <script src="./assets/data/publications.js?v=20261211-reports"></script>
+  <script src="./assets/js/i18n.js?v=20261211-news-logo"></script>
+  <script src="./assets/js/site-render.js?v=20261211-report-badge"></script>
 </body>
 </html>
