@@ -247,6 +247,17 @@
         "3128233151426244342"
       ]
     },
+    "2UwjVasAAAAJ:kNdYIx-mwKoC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "PreserveReward: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:kNdYIx-mwKoC",
+      "num_citations": 0
+    },
     "2UwjVasAAAAJ:8k81kl-MbHgC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -278,7 +289,7 @@
     "2025": 32,
     "2026": 112
   },
-  "updated": "2026-12-12T03:00:17.154533+00:00",
+  "updated": "2026-12-13T03:00:19.139225+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
