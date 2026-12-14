@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 148,
+  "citedby": 149,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -126,6 +126,21 @@
         "3187083707527837893"
       ]
     },
+    "2UwjVasAAAAJ:WF5omc3nYNoC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "NeSy-Route: A neuro-symbolic benchmark for constrained route planning in remote sensing",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:WF5omc3nYNoC",
+      "num_citations": 6,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2973243343817137202",
+      "cites_id": [
+        "2973243343817137202"
+      ]
+    },
     "2UwjVasAAAAJ:Se3iqnhoufwC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -170,21 +185,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16393430550109484676",
       "cites_id": [
         "16393430550109484676"
-      ]
-    },
-    "2UwjVasAAAAJ:WF5omc3nYNoC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "NeSy-Route: A neuro-symbolic benchmark for constrained route planning in remote sensing",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "2UwjVasAAAAJ:WF5omc3nYNoC",
-      "num_citations": 5,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2973243343817137202",
-      "cites_id": [
-        "2973243343817137202"
       ]
     },
     "2UwjVasAAAAJ:0EnyYjriUFMC": {
@@ -279,7 +279,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 148,
+  "citedby5y": 149,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -287,9 +287,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 112
+    "2026": 113
   },
-  "updated": "2026-12-13T03:00:19.139225+00:00",
+  "updated": "2026-12-14T03:00:18.092142+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
@@ -405,6 +405,11 @@
       "week": "2026-12-07",
       "citedby": 147,
       "updated": "2026-12-07T03:00:17.188072+00:00"
+    },
+    {
+      "week": "2026-12-14",
+      "citedby": 149,
+      "updated": "2026-12-14T03:00:18.092142+00:00"
     }
   ]
 }
