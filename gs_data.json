@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 149,
+  "citedby": 152,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -43,7 +43,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:9yKSN-GCB0IC",
-      "num_citations": 22,
+      "num_citations": 23,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2864960780266797793",
       "cites_id": [
         "2864960780266797793"
@@ -126,6 +126,21 @@
         "3187083707527837893"
       ]
     },
+    "2UwjVasAAAAJ:MXK_kJrjxJIC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:MXK_kJrjxJIC",
+      "num_citations": 6,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16393430550109484676",
+      "cites_id": [
+        "16393430550109484676"
+      ]
+    },
     "2UwjVasAAAAJ:WF5omc3nYNoC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -172,21 +187,6 @@
         "2338901982686123231"
       ]
     },
-    "2UwjVasAAAAJ:MXK_kJrjxJIC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "2UwjVasAAAAJ:MXK_kJrjxJIC",
-      "num_citations": 5,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16393430550109484676",
-      "cites_id": [
-        "16393430550109484676"
-      ]
-    },
     "2UwjVasAAAAJ:0EnyYjriUFMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -196,7 +196,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:0EnyYjriUFMC",
-      "num_citations": 5,
+      "num_citations": 4,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12219654304934897974",
       "cites_id": [
         "12219654304934897974"
@@ -241,7 +241,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:3fE2CSJIrl8C",
-      "num_citations": 1,
+      "num_citations": 2,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3128233151426244342",
       "cites_id": [
         "3128233151426244342"
@@ -256,6 +256,21 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:kNdYIx-mwKoC",
+      "num_citations": 1,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8649855109427223636",
+      "cites_id": [
+        "8649855109427223636"
+      ]
+    },
+    "2UwjVasAAAAJ:KlAtU1dfN6UC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:KlAtU1dfN6UC",
       "num_citations": 0
     },
     "2UwjVasAAAAJ:8k81kl-MbHgC": {
@@ -279,7 +294,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 149,
+  "citedby5y": 152,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -287,9 +302,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 113
+    "2026": 116
   },
-  "updated": "2026-12-15T03:00:18.817476+00:00",
+  "updated": "2026-12-16T03:00:17.351552+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
