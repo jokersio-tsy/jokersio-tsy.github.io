@@ -486,28 +486,6 @@
       text-underline-offset: 2px;
     }
 
-    .service-list {
-      display: grid;
-      gap: 0.85rem;
-    }
-
-    .service-item {
-      color: var(--muted);
-      font-size: 0.98rem;
-    }
-
-    .service-item strong {
-      color: var(--ink);
-      margin-right: 0.45rem;
-    }
-
-    .service-lines {
-      display: grid;
-      gap: 0.2rem;
-      margin-top: 0.28rem;
-      padding-left: 0.1rem;
-    }
-
     .news-icon {
       display: inline-flex;
       align-items: center;
@@ -1556,19 +1534,6 @@
       text-decoration: none;
     }
 
-    .service-list {
-      gap: 0.45rem;
-    }
-
-    .service-item {
-      color: var(--ink);
-      font-size: 0.96rem;
-    }
-
-    .service-item strong {
-      color: var(--ink);
-    }
-
     .citation-chart-panel {
       display: grid;
       gap: 0.85rem;
@@ -1712,7 +1677,6 @@
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#news" data-i18n="nav.news">News</a>
         <a href="#publications" data-i18n="nav.publications">Publications</a>
-        <a href="#service" data-i18n="nav.service">Service</a>
       </nav>
     </div>
   </header>
@@ -1814,8 +1778,9 @@
       </div>
       <div class="plain-panel news-panel fade-up" style="--delay: 30ms;">
         <ul class="news-list">
+          <li data-i18n="news.iclr2027">[2026/12] <span class="news-icon" aria-hidden="true">&#10022;</span><a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> and <a href="https://openreview.net/forum?id=nAiSZBK4LQ" target="_blank" rel="noreferrer"><b>CARTs</b></a> accepted to <b>ICLR 2027</b>.</li>
           <li class="news-report"><span data-i18n="news.joyaiRetailVlIntro">[2026/12] We released JD Retail’s</span> <a href="https://arxiv.org/abs/2612.16321" target="_blank" rel="noreferrer"><b>JoyAI-Retail-VL</b><span class="jd-dog-icon" aria-hidden="true"><img src="./src/jd-dog.svg" alt=""></span></a> <span class="news-report-ending" data-i18n="news.joyaiRetailVlEnding">technical report.</span></li>
-          <li data-i18n="news.uniteAaai">[2026/12] <span class="news-icon" aria-hidden="true">&#10022;</span><b>UNITE</b> accepted to <b>AAAI 2027</b>.</li>
+          <li data-i18n="news.uniteAaai">[2026/12] <span class="news-icon" aria-hidden="true">&#10022;</span><a href="./publications.html#pub-unite" data-language-link target="_blank" rel="noreferrer"><b>UNITE</b></a> accepted to <b>AAAI 2027</b>.</li>
           <li data-i18n="news.lastKdd">[2026/11] <span class="news-icon" aria-hidden="true">&#10022;</span><a href="https://arxiv.org/abs/2604.09712" target="_blank" rel="noreferrer"><b>LAST</b></a> accepted to <b>KDD 2027</b>.</li>
           <li data-i18n="news.roadmopdHf">[2026/10] <a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> reached <a href="https://huggingface.co/papers/2610.13521" target="_blank" rel="noreferrer"><b>🤗 Hugging Face Daily Papers Top 3</b></a> and was later featured in <a href="https://www.jiqizhixin.com/articles/2026-11-02-8" target="_blank" rel="noreferrer"><b>机器之心</b></a>!</li>
           <li data-i18n="news.roadmopd">[2026/10] We released the <a href="https://arxiv.org/abs/2610.13521" target="_blank" rel="noreferrer"><b>RoadMOPD</b></a> preprint, introducing cross-teacher guarding to mitigate gradient conflicts in multi-teacher on-policy distillation.</li>
@@ -1867,31 +1832,6 @@
       </div>
     </section>
 
-    <section class="section" id="service">
-      <div class="section-head">
-        <h2 class="section-title" data-i18n="service.title">🤝 Academic Service</h2>
-      </div>
-      <div class="plain-panel fade-up" style="--delay: 30ms;">
-        <div class="service-list">
-          <div class="service-item">
-            <strong data-i18n="service.journal">Journal Reviewer</strong>
-            Neural Networks.
-          </div>
-          <div class="service-item">
-            <strong data-i18n="service.conference">Conference Reviewer</strong>
-            IJCAI 2025; ICLR 2025, 2026; ICML 2026; CVPR 2026; ECCV 2026; ACM MM 2026; AAAI 2027; KDD 2027.
-          </div>
-          <div class="service-item">
-            <strong data-i18n="service.teaching">Teaching Assistant</strong>
-            <div class="service-lines">
-              <div data-i18n="service.matrix">2026 Spring: Matrix Computation, with Prof. Yu-Feng Li.</div>
-              <div data-i18n="service.ml">2026 Spring: Advanced Machine Learning, with Prof. Yu-Feng Li.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="section is-hidden" id="citations">
       <div class="section-head">
         <h2 class="section-title" data-i18n="citations.title">📈 Citations</h2>
@@ -1907,8 +1847,8 @@
     </footer>
     </div>
   </main>
-  <script src="./assets/data/publications.js?v=20261211-reports"></script>
-  <script src="./assets/js/i18n.js?v=20261211-news-logo"></script>
-  <script src="./assets/js/site-render.js?v=20261211-report-badge"></script>
+  <script src="./assets/data/publications.js?v=20261218-iclr2027"></script>
+  <script src="./assets/js/i18n.js?v=20261218-unite"></script>
+  <script src="./assets/js/site-render.js?v=20261218-unite"></script>
 </body>
 </html>

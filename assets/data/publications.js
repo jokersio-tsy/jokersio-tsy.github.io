@@ -43,6 +43,60 @@ window.SITE_PUBLICATIONS = [
     ]
   },
   {
+    slug: "roadmopd",
+    category: "conference",
+    selected: true,
+    selectedOrder: 1,
+    venueTag: "ICLR 2027",
+    title: "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
+    authors: "<u>Shi-Yu Tian</u>, Yong Liu, Ximan Liu, Tianrui Zhu, Sule Bai, Xinwei Yang, Ruiqi Liu, Kun-Yang Yu, Ming Yang, Zhi Zhou, Yu-Feng Li, Yipeng Sun, Gu Simiu.",
+    venueShort: "In: International Conference on Learning Representations.",
+    venueFull: "In: International Conference on Learning Representations (ICLR 2027).",
+    summary: "RoadMOPD combines cross-teacher-guided token credit assignment with preventive gradient projection to mitigate cross-domain conflicts in multi-teacher on-policy distillation.",
+    summaryZh: "RoadMOPD 结合跨教师引导的词元级信用分配与预防性梯度投影，缓解多教师同策略蒸馏中的跨域冲突。",
+    badges: [
+      { label: "ICLR 2027" }
+    ],
+    honors: [
+      {
+        label: "🤗 HF Daily Papers · Top 3",
+        href: "https://huggingface.co/papers/2610.13521",
+        title: "Hugging Face Daily Papers — Top 3",
+        titleZh: "Hugging Face 每日论文榜 Top 3"
+      }
+    ],
+    ratings: [],
+    thumb: {
+      type: "image",
+      src: "./projects/roadmopd/image/framework.png",
+      alt: "RoadMOPD framework: cross-teacher-guided credit assignment and preventive multi-teacher gradient projection",
+      altZh: "RoadMOPD 框架：跨教师引导的信用分配与预防性多教师梯度投影",
+      badge: "ICLR 2027",
+      contain: true
+    },
+    selectedLinks: [
+      { label: "ArXiv", href: "https://arxiv.org/abs/2610.13521", primary: true },
+      { label: "Code", href: "https://github.com/jokersio-tsy/RoadMOPD" },
+      { label: "机器之心", href: "https://www.jiqizhixin.com/articles/2026-11-02-8", title: "Media coverage by 机器之心", titleZh: "机器之心报道" }
+    ],
+    fullLinks: [
+      { label: "ArXiv", href: "https://arxiv.org/abs/2610.13521" },
+      { label: "Code", href: "https://github.com/jokersio-tsy/RoadMOPD" }
+    ]
+  },
+  {
+    slug: "carts",
+    category: "conference",
+    selected: false,
+    title: "From Bars to Trades: Unleashing the Potential of LLMs in Tick-Level Alpha Mining",
+    authors: "Kun-Yang Yu, Pengxiao Song, Xiaoxi Jiang, <u>Shi-Yu Tian</u>, Ming Yang, Xiao-Wen Yang, Zi-Jian Cheng, Lan-Zhe Guo, Zhi Zhou, Yu-Feng Li, Xiang Li.",
+    venueFull: "In: International Conference on Learning Representations (ICLR 2027).",
+    fullLinks: [
+      { label: "OpenReview", href: "https://openreview.net/forum?id=nAiSZBK4LQ" },
+      { label: "PDF", href: "https://openreview.net/pdf?id=nAiSZBK4LQ" }
+    ]
+  },
+  {
     slug: "unite",
     category: "conference",
     selected: false,
@@ -86,48 +140,6 @@ window.SITE_PUBLICATIONS = [
     ],
     fullLinks: [
       { label: "ArXiv", href: "https://arxiv.org/abs/2604.09712" }
-    ]
-  },
-  {
-    slug: "roadmopd",
-    category: "preprint",
-    selected: true,
-    selectedOrder: 1,
-    venueTag: "Preprint",
-    title: "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
-    authors: "<u>Shi-Yu Tian</u>, Yong Liu, Ximan Liu, Tianrui Zhu, Sule Bai, Xinwei Yang, Ruiqi Liu, Kun-Yang Yu, Ming Yang, Zhi Zhou, Yu-Feng Li, Yipeng Sun, Gu Simiu.",
-    venueShort: "Preprint.",
-    venueFull: "Preprint.",
-    summary: "RoadMOPD combines cross-teacher-guided token credit assignment with preventive gradient projection to mitigate cross-domain conflicts in multi-teacher on-policy distillation.",
-    summaryZh: "RoadMOPD 结合跨教师引导的词元级信用分配与预防性梯度投影，缓解多教师同策略蒸馏中的跨域冲突。",
-    badges: [
-      { label: "Preprint" }
-    ],
-    honors: [
-      {
-        label: "🤗 HF Daily Papers · Top 3",
-        href: "https://huggingface.co/papers/2610.13521",
-        title: "Hugging Face Daily Papers — Top 3",
-        titleZh: "Hugging Face 每日论文榜 Top 3"
-      }
-    ],
-    ratings: [],
-    thumb: {
-      type: "image",
-      src: "./projects/roadmopd/image/framework.png",
-      alt: "RoadMOPD framework: cross-teacher-guided credit assignment and preventive multi-teacher gradient projection",
-      altZh: "RoadMOPD 框架：跨教师引导的信用分配与预防性多教师梯度投影",
-      badge: "Preprint",
-      contain: true
-    },
-    selectedLinks: [
-      { label: "ArXiv", href: "https://arxiv.org/abs/2610.13521", primary: true },
-      { label: "Code", href: "https://github.com/jokersio-tsy/RoadMOPD" },
-      { label: "机器之心", href: "https://www.jiqizhixin.com/articles/2026-11-02-8", title: "Media coverage by 机器之心", titleZh: "机器之心报道" }
-    ],
-    fullLinks: [
-      { label: "ArXiv", href: "https://arxiv.org/abs/2610.13521" },
-      { label: "Code", href: "https://github.com/jokersio-tsy/RoadMOPD" }
     ]
   },
   {

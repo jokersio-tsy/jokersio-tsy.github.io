@@ -174,7 +174,7 @@
       : "";
 
     return `
-      <li>
+      <li id="pub-${escapeHtml(publication.slug)}">
         <div class="pub-title" lang="en" translate="no">${escapeHtml(publication.title)}</div>
         <div class="pub-authors" lang="en" translate="no">${emphasizeAuthorName(publication.authors)}</div>
         <div class="pub-venue" lang="en" translate="no">${formatVenue(publication.venueFull || publication.venueShort || "")}</div>
