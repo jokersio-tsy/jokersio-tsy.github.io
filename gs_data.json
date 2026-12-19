@@ -17,7 +17,7 @@
   ],
   "email_domain": "@lamda.nju.edu.cn",
   "homepage": "https://www.lamda.nju.edu.cn/tiansy/",
-  "citedby": 152,
+  "citedby": 154,
   "publications": {
     "2UwjVasAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -73,7 +73,7 @@
       },
       "filled": false,
       "author_pub_id": "2UwjVasAAAAJ:YsMSGLbcyi4C",
-      "num_citations": 10,
+      "num_citations": 11,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13509911868097941693,11851664692189461412,5813773494250998201",
       "cites_id": [
         "13509911868097941693",
@@ -187,6 +187,21 @@
         "2338901982686123231"
       ]
     },
+    "2UwjVasAAAAJ:5nxA0vEk-isC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "LookStep: Efficient Vision-Language Navigation with Linguistic Foresight and Event Driven Memory",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "2UwjVasAAAAJ:5nxA0vEk-isC",
+      "num_citations": 4,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16882596181438724365",
+      "cites_id": [
+        "16882596181438724365"
+      ]
+    },
     "2UwjVasAAAAJ:0EnyYjriUFMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -215,21 +230,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16037758975560951759",
       "cites_id": [
         "16037758975560951759"
-      ]
-    },
-    "2UwjVasAAAAJ:5nxA0vEk-isC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "LookStep: Efficient Vision-Language Navigation with Linguistic Foresight and Event Driven Memory",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "2UwjVasAAAAJ:5nxA0vEk-isC",
-      "num_citations": 3,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16882596181438724365",
-      "cites_id": [
-        "16882596181438724365"
       ]
     },
     "2UwjVasAAAAJ:3fE2CSJIrl8C": {
@@ -294,7 +294,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 152,
+  "citedby5y": 154,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 4,
@@ -302,9 +302,9 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 32,
-    "2026": 116
+    "2026": 118
   },
-  "updated": "2026-12-18T03:00:18.025526+00:00",
+  "updated": "2026-12-19T03:00:17.938387+00:00",
   "citation_history": [
     {
       "week": "2026-06-08",
